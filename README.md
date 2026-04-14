@@ -42,19 +42,19 @@ Trabajo en la intersección entre identidad visual sólida e infraestructura dig
 
 **Atlantic Inmobiliaria** · Italia / Cuba / España · desde 2008  
 Ecosistema digital completo para inmobiliaria premium: WordPress escalable con desarrollos PHP/MySQL a medida, catálogo de inmuebles, sistema de gestión multi-sede y bot de Telegram multiidioma (ES/IT/EN) con derivación a asesor humano.  
-`PHP` `MySQL` `WordPress` `Telegram Bot API`
+`PHP` `MySQL` `WordPress` `Telegram Bot API` `Astro` `Next` `Node.js`  
 
 ---
 
-**Devox Caribe** · México / Cuba  
+**Devox Caribe** · México / Cuba · +3 años
 Dos aplicaciones Android nativas a medida: app tintómetro para ajuste de color en producción industrial y app comercial para gestión de punto de venta. Desarrollo completo desde UI hasta lógica de negocio.  
-`Kotlin` `Android Studio` `MySQL`
+`Kotlin` `Android Studio` `MySQL` 
 
 ---
 
 **Todo Sobre Pesca** · Miami, USA · +4 años  
 Plataforma digital para comunidad de pesca deportiva en el sur de Florida: sitio web, e-commerce, sistemas de gestión y producción de contenido visual sostenida para mercado anglosajón.  
-`WordPress` `PHP` `WooCommerce` `Adobe Suite`
+`Astro` `Node.js` `TailwindCSS` `WordPress` `PHP` `WooCommerce` `Adobe Suite` 
 
 ---
 
