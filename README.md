@@ -1,7 +1,7 @@
 # Miguel Martínez Soler
 
 **Full-Stack Creative** · Diseño gráfico + Desarrollo web + Sistemas a medida  
-18 años · +7.000 proyectos · Lugo, Galicia, España  
+18 años · +4.000 proyectos · Lugo, Galicia, España  
 Trabajo en la intersección entre identidad visual sólida e infraestructura digital robusta.
 
 ---
