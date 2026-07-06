@@ -41,6 +41,14 @@ Trabajo en la intersección entre identidad visual sólida e infraestructura dig
 
 ## Proyectos destacados
 
+---
+
+**ASPALU - Asistente de IA** · Lugo, Galicia · en proceso  
+Asistente virtual con interpretacion de voz para pacientes con Parkinson exclusivo de la asociación. El asistente además trabaja con profesionales y familiares de los pacientes de la asociación ASPALU para brindar informaciones sobre el avance, medicamentos, terapias y detalles de pacientes.  
+`Ollama` `AnythingLLM` `Astro` 
+
+---
+
 **Atlantic Inmobiliaria** · Italia / Cuba / España · desde 2008  
 Ecosistema digital completo para inmobiliaria premium: WordPress escalable con desarrollos PHP/MySQL a medida, catálogo de inmuebles, sistema de gestión multi-sede y bot de Telegram multiidioma (ES/IT/EN) con derivación a asesor humano.  
 `PHP` `MySQL` `WordPress` `Telegram Bot API` `Astro` `Next` `Node.js`  
